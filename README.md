@@ -12,10 +12,12 @@ What code components are necessary to build the game?
 The code components that are necessary to build the game are a Scanner to get the user's input and Math.random() so you can cast an integer for the dice. Another component that you need is the if/else loop because to sort the come out roll and need logical operators such as ||, &&, !. Lastly, you need to include String.equals() to check if the player wants to play the game again. 
 
 Where does DeMorgan's law apply to the logic?
-The DeMorgan Law applies in the loop which keeps rolling for the point. We need to keep rolling until when the roll is not 7 or the Point. This is the same as keep on rolling until it is the Point or a 7. This is what it is saying in code terms: 
-(!(currentRoll == point || currentRoll == 7))
+
+The law applies to the logic via TODO 4 with the while statement containing the DeMorgan's Law of while (currentRoll != point || currentRoll != 7), where instead of having !(currentRoll == point && currentRoll == 7) it separates them out and switches from and to or operator. 
 
 Create a truth table based on the game logic.
-
-
-<img width="303" height="148" alt="image" src="https://github.com/user-attachments/assets/51f55942-6b9d-4d31-b90c-8d08ff2e2e12" />
+a b !a !b a || b !(a || b) !a && !b 
+F F  T  T   F       T          T       
+T F  F  T   T       F          F     
+F T  T  F   T       F          F       
+T T  F  F   T       F          F       
