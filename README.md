@@ -20,4 +20,9 @@ Create a truth table based on the game logic.
 
 <img width="303" height="148" alt="image" src="https://github.com/user-attachments/assets/51f55942-6b9d-4d31-b90c-8d08ff2e2e12" />
 
+Screen Recording Of the Game:
+
+
+https://github.com/user-attachments/assets/f988852c-4eb0-4a59-a2c0-4e8da7281e33
+
 
