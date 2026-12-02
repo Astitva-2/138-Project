@@ -16,8 +16,4 @@ The DeMorgan Law applies in the loop which keeps rolling for the point. We need 
 (!(currentRoll == point || currentRoll == 7))
 
 Create a truth table based on the game logic.
-A      B      !(A||B)      !A&&B      Result
-T      F        F            F          Stop: Win
-T      T        F            F          Not possible since point will never be 7
-F      T        F            F          Stop: Lost
-F      F        T            T          Roll Again
+<img width="303" height="148" alt="image" src="https://github.com/user-attachments/assets/51f55942-6b9d-4d31-b90c-8d08ff2e2e12" />
