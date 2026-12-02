@@ -3,8 +3,7 @@ import java.util.Scanner;
 public class JavaCraps {
     public static void main(String[] args) {
         
-        // TODO 1: Object Creation 
-        // Instantiate a new Scanner object named 'input' to read from System.in
+       //This creates a scanner object to get input from the user
         Scanner input = new Scanner(System.in);
         
         boolean keepPlaying = true;
@@ -16,19 +15,16 @@ public class JavaCraps {
             System.out.println("Press Enter to roll the Come Out roll...");
             input.nextLine();
             
-            // TODO 2: Static Math Class
-            int x = (int)(Math.random() * 6) + 1; // Roll first die
-            int y = (int)(Math.random() * 6) + 1; // Roll second die
-            // Use Math.random() to simulate rolling two 6-sided dice.
-            // Remember Math.random() returns a double from 0.0 to 0.999... 
-            // You must cast it to an (int) and shift the range to 1-6.
-            
+           //Math.random() generates a double (decimal) and casts it to an integer 
+           // with * 6 and +1 to generate a random number from 1-6 for each die
+            int x = (int)(Math.random() * 6) + 1; 
+            int y = (int)(Math.random() * 6) + 1; 
             
             int comeOutRoll = x + y;
             System.out.println("You rolled a " + comeOutRoll);
             
-            // TODO 3: If / Else If Statements
-            // Write the logic to check for a Pass (7 or 11) or a Crap (2, 3, or 12)
+            //The statement checks if the player wins with either a 7 or 11, but loses if they get a 2,3, or 12
+            //Or they can get a point if its any other number
             if (comeOutRoll == 7 || comeOutRoll == 11) {
                 System.out.println("Pass! You win the come out roll!");
             } 
@@ -42,11 +38,10 @@ public class JavaCraps {
                 
                 int currentRoll = 0;
                 
-                // TODO 4: De Morgan's Law
-                // Write a while loop condition that continues rolling as long as:
-                // currentRoll is NOT the point AND currentRoll is NOT 7.
-                // HINT: Use De Morgan's Law format: !(a || b) instead of (!a && !b)
-                boolean dcondition = true; //Treat this as an if statement
+
+                //Will continue rolling while the current roll is not Point
+                //and it isn't 7.
+                boolean dcondition = true; 
                 while (!(currentRoll == point || currentRoll == 7)) {
                     System.out.println("Press Enter to roll for the point...");
                     input.nextLine(); 
@@ -69,9 +64,8 @@ public class JavaCraps {
             System.out.print("\nDo you want to play again? (yes/no): ");
             String response = input.nextLine();
             
-            // TODO 5: String .equals() method
-            // We cannot use == to compare Strings in Java because they are Objects.
-            // Update the condition below to check if 'response' equals "yes".
+           //This uses a .equals() method to compare the user's response 
+            //with "yes" and if they matchm the game will start another round
             if (response.equals("yes")) {
                 keepPlaying = true;
             } else {
